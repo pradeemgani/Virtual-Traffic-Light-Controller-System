@@ -59,7 +59,7 @@ The system operates in the following sequence:
 - Continuous operation without manual intervention.
 
 ## Project Files
-- `traffic_light_controller.ino` – Arduino source code.
+- `traffic_light_controller1.ino` – Arduino source code.
 - `Circuit_Diagram.png` – Circuit connection diagram.
 - `Traffic_Light_Simulation.mp4` – Project simulation video.
 
